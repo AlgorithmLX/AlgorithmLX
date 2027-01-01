@@ -12,6 +12,9 @@ I know languages:
 - Russian (main)
 - English
 
+Learning:
+- Finnish (Suomi)
+
 I'm: DevOps developer
 
 About me: 
