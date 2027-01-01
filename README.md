@@ -28,6 +28,6 @@ My PC Specifications:
 - CPU: AMD FX™-8350
 - GPU: Sapphire AMD Radeon RX 580 Nitro+ (RX 580 NEVER DIES!)
 - RAM: Patriot Viper Memory 8GB x2
-- OS: Windows 10 Pro
+- OS: Windows 11 Home Edition for Single Language
 
-![AlgorithmLX's GitHub stats](https://github-readme-stats.vercel.app/api?username=AlgorithmLX&count_private=true&theme=dark)
+I'm not a vibe coder, but I actively experiment with AI in development (except for serious projects, where I prefer writtung code myself).
