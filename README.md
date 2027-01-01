@@ -3,7 +3,7 @@ I'm AlgorithmLX, my name is Nero.
 
 Sex: male
 
-Age: 19 yo
+Age: 19
 
 Birthday: September 12
 
