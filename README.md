@@ -30,4 +30,4 @@ My PC Specifications:
 - RAM: Patriot Viper Memory 8GB x2
 - OS: Windows 11 Home Edition for Single Language
 
-I'm not a vibe coder, but I actively experiment with AI in development (except for serious projects, where I prefer writting code myself).
+I'm not a vibe coder, but I actively experiment with AI in development (except for serious projects, where I prefer writing code myself).
